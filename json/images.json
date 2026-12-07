@@ -1,38 +1,39 @@
 {
   "imgList": [
-    "image/20261204/report_capital_STRONG_2026-12-04.png",
-    "image/20261204/report_capital_USAA_2026-12-04.png",
-    "image/20261204/report_cathay_EA_2026-12-04.png",
-    "image/20261204/report_ctbc_406A_2026-12-04.png",
-    "image/20261204/report_ctbc_995A_2026-12-04.png",
-    "image/20261204/report_fhtrust_ETF23_2026-12-04.png",
-    "image/20261204/report_fhtrust_ETF24_2026-12-04.png",
-    "image/20261204/report_firstgold_994A_2026-12-04.png",
-    "image/20261204/report_nomura_980A_2026-12-04.png",
-    "image/20261204/report_nomura_985A_2026-12-04.png",
-    "image/20261204/report_nomura_999A_2026-12-04.png",
-    "image/20261204/report_uni_49YTW_2026-12-04.png",
-    "image/20261204/report_uni_61YTW_2026-12-04.png",
-    "image/20261204/report_uni_63YTW_2026-12-04.png"
+    "image/20261207/report_capital_NEW_2026-12-07.png",
+    "image/20261207/report_capital_STRONG_2026-12-07.png",
+    "image/20261207/report_capital_USAA_2026-12-07.png",
+    "image/20261207/report_cathay_EA_2026-12-07.png",
+    "image/20261207/report_ctbc_406A_2026-12-07.png",
+    "image/20261207/report_ctbc_995A_2026-12-07.png",
+    "image/20261207/report_fhtrust_ETF23_2026-12-07.png",
+    "image/20261207/report_fhtrust_ETF24_2026-12-07.png",
+    "image/20261207/report_firstgold_994A_2026-12-07.png",
+    "image/20261207/report_nomura_980A_2026-12-07.png",
+    "image/20261207/report_nomura_985A_2026-12-07.png",
+    "image/20261207/report_nomura_999A_2026-12-07.png",
+    "image/20261207/report_uni_49YTW_2026-12-07.png",
+    "image/20261207/report_uni_61YTW_2026-12-07.png",
+    "image/20261207/report_uni_63YTW_2026-12-07.png"
   ],
-  "reportDate": "20261204",
+  "reportDate": "20261207",
   "indexImages": [
-    "image/20261204/consensus.png"
+    "image/20261207/consensus.png"
   ],
   "indexData": {
     "加權指數": {
       "symbol": "tse_t00.tw",
-      "date": "2026-12-04",
-      "close": 40963.46,
-      "change": -1079.63,
-      "pct": -2.57
+      "date": "2026-12-07",
+      "close": 38886.28,
+      "change": -2077.18,
+      "pct": -5.07
     },
     "櫃買指數": {
       "symbol": "otc_o00.tw",
-      "date": "2026-12-04",
-      "close": 317.9,
-      "change": -7.02,
-      "pct": -2.16
+      "date": "2026-12-07",
+      "close": 300.13,
+      "change": -17.77,
+      "pct": -5.59
     }
   },
   "ETF_NAME_BY_CODE": {
@@ -53,6 +54,6 @@
     "983A": "00983A 中國信託ARK創新主動式ETF基金",
     "406A": "00406A 中國信託台灣收益成長主動式ETF基金"
   },
-  "consensusImage": "image/20261204/consensus.png",
+  "consensusImage": "image/20261207/consensus.png",
   "dailySummaryImage": null
 }
